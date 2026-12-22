@@ -15,7 +15,7 @@ jobs:
     # action env block, which the Gitea runner leaves unexpanded, so run the CLI directly
     - name: Install terraform-docs
       env:
-        TFDOCS_VERSION: 0.24.0
+        TFDOCS_VERSION: 0.25.1
       run: |
         base="https://github.com/terraform-docs/terraform-docs/releases/download/v${TFDOCS_VERSION}"
         file="terraform-docs-v${TFDOCS_VERSION}-linux-amd64.tar.gz"
